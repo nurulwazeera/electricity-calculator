@@ -22,7 +22,7 @@ $fields = [
 $values = array_fill_keys(array_keys($fields), '');
 $inputs = [];
 $rows = [];
-$error = '';
+$error = ''; 
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     foreach ($fields as $name => $label) {
